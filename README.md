@@ -6,6 +6,7 @@ Computer science student and NCAA athlete at UT Tyler. I work on trading systems
 
 | Project | What it is | Built with |
 |---|---|---|
+| [**Reversal and news study**](https://github.com/Odey340/reversal-news-study) | Tests whether S&P 500 price moves without news reverse more. Rules set in advance, one holdout run. The effect was too small to trade after costs. | Python |
 | [**Olly**](https://github.com/Odey340/Olly) | Tick-level futures backtester. About 50 ns per tick including parsing, with identical trades on GCC, Clang and MSVC checked in CI. | C++17, Python |
 | [**Artemis**](https://github.com/Odey340/Artemis) | Arbitrage engine for Kalshi prediction markets: fee-aware sizing against order-book depth, leg-risk handling and risk limits. Polymarket pairs are paper-traded. | C++17 |
 | [**TideTracker**](https://github.com/Odey340/TideAPI) | Live tides for any coast, using NOAA stations in the US and an ocean model elsewhere. Includes a JSON API. | TypeScript, Next.js |
