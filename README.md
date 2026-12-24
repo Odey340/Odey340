@@ -1,4 +1,16 @@
-# I'm Odey
+# Odey Jeffs
 
-I'm a student-athlete at UT Tyler with a strong interest in software engineering, computer systems, and quantitative research  
-Love Poker, Chess, C++ and Geoguessr.
+Computer science student and NCAA athlete at UT Tyler. I work on trading systems, low-level C++, and market research. I also do embedded systems research on Bluetooth and UWB ranging, and I'm building [Tally](https://github.com/Odey340/Tally), which started as a hackathon project.
+
+## Selected work
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**Olly**](https://github.com/Odey340/Olly) | Tick-level futures backtester. About 50 ns per tick including parsing, with identical trades on GCC, Clang and MSVC checked in CI. | C++17, Python |
+| [**Artemis**](https://github.com/Odey340/Artemis) | Arbitrage engine for Kalshi prediction markets: fee-aware sizing against order-book depth, leg-risk handling and risk limits. Polymarket pairs are paper-traded. | C++17 |
+| [**TideTracker**](https://github.com/Odey340/TideAPI) | Live tides for any coast, using NOAA stations in the US and an ocean model elsewhere. Includes a JSON API. | TypeScript, Next.js |
+| [**Scallion**](https://github.com/Odey340/Scallion) | Biological age estimates from a blood panel. Team project that won two prizes at HackRice 16. | TypeScript, Python, MATLAB |
+
+Away from the keyboard: poker, chess and GeoGuessr.
+
+[LinkedIn](https://www.linkedin.com/in/odeydj)
